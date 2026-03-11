@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lycee Technique de Ntui</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth;}
+body{background:#f3fff3;}
+header{background:#4CAF50;padding:15px;}
+nav{display:flex;justify-content:space-between;align-items:center;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav a{text-decoration:none;color:white;font-weight:bold;}
+nav a:hover{
+color:#0a3d0a;
+}
+.logo{display:flex;align-items:center;gap:10px;color:white;font-weight:bold;}
+.logo img{width:40px;height:40px;border-radius:50%;}
+.hero{height:30vh;background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url("images/baniere.jpg");background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;text-align:center;}
+.hero h2{font-size:45px;animation:fadeDown 1s ease;}
+.hero p{font-size:18px;animation:fadeUp 1s ease;}
+section{padding:35px 10%;}
+h2{color:#35ad3d;margin-bottom:30px;}
+.accueil-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.box{background:white;padding:25px;border-radius:10px;box-shadow:0 10px 20px rgba(0,0,0,0.1);transition:0.4s;}
+.box:hover{transform:translateY(-10px);}
+.box-img{width:100%;margin-top:15px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1);}
+.a-la-une-img{width:100%;margin-top:15px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1);}
+footer{background:#4CAF50;color:white;text-align:center;padding:25px;margin-top:40px;}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-40px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+@media(max-width:768px){.accueil-grid{grid-template-columns:1fr;}.hero h2{font-size:30px;}}
+.hero-carousel{
+  position:relative;
+  width:100%;
+  height: 250px;
+  overflow:hidden;
+  border-radius: 10px;
+}
+
+.slide-track{
+  display:flex;
+  width:400%; /* 100% x nombre de slides */
+  height:100%;
+  animation:slide 16s infinite;
+}
+
+.slide{
+  width:100%;
+  flex-shrink:0;
+  height:100%;
+}
+
+.slide img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* Animation défilement automatique */
+@keyframes slide{
+  0%{transform:translateX(0);}
+  20%{transform:translateX(0);}
+  25%{transform:translateX(-100%);}
+  45%{transform:translateX(-100%);}
+  50%{transform:translateX(-200%);}
+  70%{transform:translateX(-200%);}
+  75%{transform:translateX(-300%);}
+  95%{transform:translateX(-300%);}
+  100%{transform:translateX(0);}
+}
+.carousel-une{
+width:100%;
+height:400px;
+overflow:hidden;
+position:relative;
+margin-top:15px;
+border-radius:10px;
+}
+
+.carousel-une img{
+width:100%;
+height:400px;
+object-fit:cover;
+position:absolute;
+opacity:0;
+animation:slideUne 16s infinite;
+}
+
+/* délai pour chaque image */
+
+.carousel-une img:nth-child(1){
+animation-delay:0s;
+}
+
+.carousel-une img:nth-child(2){
+animation-delay:4s;
+}
+
+.carousel-une img:nth-child(3){
+animation-delay:8s;
+}
+
+.carousel-une img:nth-child(4){
+animation-delay:12s;
+}
+
+.carousel-une img:nth-child(5){
+animation-delay:12s;
+}
+.carousel-une img:nth-child(6){
+animation-delay:12s;
+}
+
+@keyframes slideUne{
+
+0%{opacity:0}
+5%{opacity:1}
+25%{opacity:1}
+30%{opacity:0}
+100%{opacity:0}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">
+<img src="images/logo.png" alt="Logo Lycee">
+<span>Lycee Technique de Ntui</span>
+</div>
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="specialite.html">Specialites</a></li>
+<li><a href="galerie.html">Galerie</a></li>
+</ul>
+</nav>
+</header>
+
+<div class="hero">
+<h2>Bienvenue au Lycee Technique de Ntui</h2>
+<p>Former les talents techniques de demain</p>
+</div>
+</div>
+<section id="accueil">
+<h2>Accueil</h2>
+<div class="accueil-grid">
+
+<div class="box">
+<h3>A LA UNE</h3>
+<p>
+� Journees Portes Ouvertes et Entrepreneuriale JPOE 2026 <br><br>
+� Organisation de la journee culturelle<br><br>
+� Resultats des examens disponibles
+</p>
+<div class="carousel-une">
+<img src="images/IM7.jpg">
+<img src="images/IM1.jpg">
+<img src="images/IM2.jpg">
+<img src="images/IM3.jpg">
+<img src="images/IM4.jpg">
+
+</div>
+
+</div>
+
+<div class="box">
+<h3>Mot du Proviseur</h3>
+<p>
+Bienvenue au Lycee Technique de Ntui.
+ Notre mission est de former des techniciens competents 
+ capables de contribuer au developpement industriel et technologique
+</p>
+<img src="images/proviseur.jpg" alt="Le Proviseur" class="box-img">
+</div>
+
+</div>
+</section>
+
+<footer>
+� 2026 Lycee Technique de Ntui - Tous droits reserves
+</footer>
+
+</body>
+</html>

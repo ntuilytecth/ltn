@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Galerie - Lycee Technique de Ntui</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{font-family:Arial;margin:0;background:#f3fff3;}
+header{background:#4CAF50;padding:15px;}
+nav{display:flex;justify-content:space-between;align-items:center;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav a{text-decoration:none;color:white;font-weight:bold;}
+.logo{display:flex;align-items:center;gap:10px;color:white;font-weight:bold;}
+.logo img{width:40px;height:40px;border-radius:50%;}
+section{padding:60px 10%;}
+h2{color:#2e7d32;margin-bottom:30px;}
+.carousel{overflow:hidden;padding:20px 0;background:#e9ffe9;}
+.slide-track{display:flex;width:calc(250px * 16);animation:scroll 40s linear infinite;}
+.slide-track img{width:350px;margin:10px;border-radius:10px;transition:20s;}
+.slide-track img:hover{transform:scale(1.08);}
+@keyframes scroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+footer{background:#4CAF50;color:white;text-align:center;padding:25px;margin-top:40px;}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">
+<img src="images/logo.png" alt="Logo Lyc�e">
+<span>Lycee Technique de Ntui</span>
+</div>
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="specialite.html">Specialite</a></li>
+<li><a href="galerie.html">Galerie</a></li>
+</ul>
+</nav>
+</header>
+
+<section>
+<h2>Galerie du Lycee Technique de Ntui</h2>
+<div class="carousel">
+  <div class="slide-track">
+    <img src="images/entrepreneuriat.png" alt="">
+    <img src="images/baniere.jpg" alt="">
+    <img src="images/IM4.jpg" alt="">
+    <img src="images/IM5.jpg" alt="">
+    <img src="images/IM8.jpg" alt="">
+    <img src="images/atelier.jpg" alt="">
+    <img src="images/langue2.jpg" alt="">
+    <img src="images/IM1.jpg" alt="">
+    <img src="images/IM8.jpg" alt="">
+    <img src="images/IM9.jpg" alt="">
+  </div>
+</div>
+</section>
+
+<footer>
+� 2026 Lycee Technique de Ntui
+</footer>
+
+</body>
+</html>
